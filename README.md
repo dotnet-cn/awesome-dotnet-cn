@@ -6,6 +6,9 @@
 半自动Java转.NET神器  
 https://github.com/nissl-lab/JavaToCSharp  
 
+Lidless 真正关闭笔记本内屏，让电脑继续全速运行的 Windows 小工具  
+https://github.com/Yang-YTY123/screen-off-keep-awake  
+
 ## ORM库
 
 NBear ORM库 (200X年很火的ORM)  
