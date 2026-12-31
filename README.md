@@ -9,6 +9,9 @@ https://github.com/nissl-lab/JavaToCSharp
 Lidless 真正关闭笔记本内屏，让电脑继续全速运行的 Windows 小工具  
 https://github.com/Yang-YTY123/screen-off-keep-awake  
 
+AudioGrab 从视频中提取 MP3 音频的 Windows 桌面工具，支持批量队列、失败重试和提取前剪辑
+https://github.com/Yang-YTY123/audiograb-video-audio-extractor
+
 ## ORM库
 
 NBear ORM库 (200X年很火的ORM)  
